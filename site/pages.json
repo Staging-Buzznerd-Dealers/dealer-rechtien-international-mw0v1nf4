@@ -75,6 +75,24 @@
     }
   },
   {
+    "slug": "order-parts",
+    "title": "Order Truck Parts Online | Rechtien International Trucks and Carolina International Trucks",
+    "description": "Order OEM and aftermarket commercial truck parts: send your contact details, truck and the parts you need, and a Rechtien or Carolina International parts specialist will get back to you.",
+    "path": "/parts/order-parts",
+    "out": "parts/order-parts/index.html",
+    "dir": "order-parts",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
+  },
+  {
     "slug": "service",
     "title": "Commercial Truck Service & Repair in Florida & South Carolina",
     "description": "Truck service and repair for all makes at Rechtien International Trucks and Carolina International Trucks in South Carolina and South Florida: preventive maintenance, diagnostics, warranty work, alignment, A/C and mobile service.",

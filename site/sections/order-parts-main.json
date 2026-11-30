@@ -1,0 +1,168 @@
+{
+  "version": 2,
+  "id": "order-parts-main",
+  "name": "Order parts: form and locations",
+  "description": "The parts order form beside a list of every location (name, address, phone). Fill the list from Locations with the placement's From Locations switch; the form is the Order parts form in Forms.",
+  "props": [
+    {
+      "key": "sideHeading",
+      "type": "text",
+      "label": "Locations heading",
+      "default": "Our locations"
+    },
+    {
+      "key": "locations",
+      "type": "list",
+      "label": "Locations",
+      "fields": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Name"
+        },
+        {
+          "key": "streetAddress",
+          "type": "text",
+          "label": "Street address"
+        },
+        {
+          "key": "city",
+          "type": "text",
+          "label": "City"
+        },
+        {
+          "key": "region",
+          "type": "text",
+          "label": "State"
+        },
+        {
+          "key": "postalCode",
+          "type": "text",
+          "label": "Postal code"
+        },
+        {
+          "key": "phone",
+          "type": "text",
+          "label": "Phone"
+        },
+        {
+          "key": "phoneUrl",
+          "type": "url",
+          "label": "Phone link"
+        },
+        {
+          "key": "href",
+          "type": "url",
+          "label": "Page link"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "om",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "order-form"
+      },
+      "children": [
+        {
+          "id": "om-row",
+          "type": "row",
+          "props": {
+            "gap": 7,
+            "stackOn": "tablet",
+            "align": "start"
+          },
+          "children": [
+            {
+              "id": "om-form",
+              "type": "column",
+              "props": {
+                "span": 8
+              },
+              "children": [
+                {
+                  "id": "om-widget",
+                  "type": "form",
+                  "props": {
+                    "formId": "parts-order"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "om-side",
+              "type": "column",
+              "props": {
+                "span": 4
+              },
+              "children": [
+                {
+                  "id": "om-side-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{sideHeading}}",
+                    "headingLevel": 2,
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "om-side-rows",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "om-loc",
+                      "type": "column",
+                      "props": {
+                        "span": 12,
+                        "repeat": "locations"
+                      },
+                      "children": [
+                        {
+                          "id": "om-loc-name",
+                          "type": "heading",
+                          "props": {
+                            "text": "{{name}}",
+                            "headingLevel": 3,
+                            "align": "center"
+                          }
+                        },
+                        {
+                          "id": "om-loc-addr",
+                          "type": "text",
+                          "props": {
+                            "text": "{{streetAddress}}, {{city}}, {{region}} {{postalCode}}",
+                            "align": "center",
+                            "width": "full"
+                          }
+                        },
+                        {
+                          "id": "om-loc-phone",
+                          "type": "text",
+                          "props": {
+                            "text": "Phone: <a href=\"{{phoneUrl}}\">{{phone}}</a>",
+                            "align": "center",
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "css": "/* Order parts: the form on the left and a card of every location on the right. Section headings inside the form (Contact info, Vehicle info, Requested parts) are drawn here by field, because a form has no heading field. */\n.bz-section[data-bz-node=\"om\"]{padding-block:clamp(48px,5vw,80px)}\n[data-bz-node=\"om\"] .bz-block{padding-block:0}\n[data-bz-node=\"om-widget\"] .bz-container,[data-bz-node=\"om-side\"] .bz-container{padding:0;max-width:none}\n/* The form: a light panel with white inputs */\n[data-bz-node=\"om-widget\"] .bz-form{max-width:none;border:0;border-radius:0;padding:clamp(20px,2.6vw,32px);background:#f1f1ef;row-gap:16px;column-gap:var(--space-4)}\n[data-bz-node=\"om-widget\"] .bz-form__t{display:none}\n[data-bz-node=\"om-widget\"] label,[data-bz-node=\"om-widget\"] .bz-field>span{font:700 .75rem/1.4 var(--font-body);color:var(--ink)}\n[data-bz-node=\"om-widget\"] input[type=text],[data-bz-node=\"om-widget\"] input[type=email],[data-bz-node=\"om-widget\"] input[type=tel],[data-bz-node=\"om-widget\"] input[type=number],[data-bz-node=\"om-widget\"] textarea,[data-bz-node=\"om-widget\"] select{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #c9c9c4;border-radius:2px;background:#fff;font:400 .9375rem var(--font-body);color:var(--ink)}\n[data-bz-node=\"om-widget\"] textarea{min-height:130px}\n[data-bz-node=\"om-widget\"] .bz-choices{flex-direction:row;flex-wrap:wrap;gap:8px 22px}\n[data-bz-node=\"om-widget\"] .bz-choice{font-size:.8125rem}\n/* Section headings, drawn above the first field of each group */\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po-first\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po-last\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po-year\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po-make\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po-part\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po-partno\"]{margin-top:44px}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po-first\"]:first-child,[data-bz-node=\"om-widget\"] [data-bz-field=\"po-last\"]{margin-top:44px}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po-first\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po-year\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po-part\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po2-part\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po3-part\"]{position:relative}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po-first\"]::before,[data-bz-node=\"om-widget\"] [data-bz-field=\"po-year\"]::before,[data-bz-node=\"om-widget\"] [data-bz-field=\"po-part\"]::before,[data-bz-node=\"om-widget\"] [data-bz-field=\"po2-part\"]::before,[data-bz-node=\"om-widget\"] [data-bz-field=\"po3-part\"]::before{position:absolute;left:0;top:-38px;font:700 1.375rem/1.2 var(--font-heading);letter-spacing:0;text-transform:uppercase;color:var(--ink);white-space:nowrap}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po-first\"]::before{content:\"Contact info\"}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po-year\"]::before{content:\"Vehicle info\"}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po-part\"]::before{content:\"Requested parts\"}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po2-part\"]::before{content:\"Second part\"}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po3-part\"]::before{content:\"Third part\"}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po2-part\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po2-partno\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po3-part\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po3-partno\"]{margin-top:44px}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po-more\"]{padding-top:16px;border-top:1px solid #d6d6d1}\n[data-bz-node=\"om-widget\"] [data-bz-field=\"po-more\"] select{max-width:22rem}\n/* Submit */\n[data-bz-node=\"om-widget\"] button[type=submit]{justify-self:start;align-self:flex-start;flex:0 0 auto;min-width:140px}\n/* Locations card */\n[data-bz-node=\"om-side\"]{background:#f1f1ef;padding:clamp(18px,2vw,26px)}\n[data-bz-node=\"om-side-h\"] h2{margin:0 0 18px;font:700 1.125rem/1.2 var(--font-heading);text-transform:uppercase;text-align:center}\n[data-bz-node=\"om-side-rows\"]{background:#fff;padding:6px 18px}\n[data-bz-node=\"om-side-rows\"]>.bz-col{padding:20px 0;border-bottom:1px solid #e1e1dd}\n[data-bz-node=\"om-side-rows\"]>.bz-col:last-child{border-bottom:0}\n[data-bz-node^=\"om-loc-name\"] h3{margin:0 0 10px;font:700 1rem/1.2 var(--font-heading);text-transform:uppercase}\n[data-bz-node^=\"om-loc-addr\"] p,[data-bz-node^=\"om-loc-phone\"] p{margin:0 0 4px;font-size:.875rem;line-height:1.6;color:#3d3c39}\n[data-bz-node^=\"om-loc-phone\"] a{color:var(--ink);text-decoration:none;font-weight:700}\n[data-bz-node^=\"om-loc-phone\"] a:hover{text-decoration:underline}\n@media (max-width:1100px){[data-bz-node=\"om-side\"]{margin-top:32px}}\n@media (max-width:640px){\n  [data-bz-node=\"om-widget\"] [data-bz-field=\"po-last\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po-make\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po-partno\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po2-partno\"],[data-bz-node=\"om-widget\"] [data-bz-field=\"po3-partno\"]{margin-top:0}\n  [data-bz-node=\"om-widget\"] [data-bz-field=\"po-first\"]::before,[data-bz-node=\"om-widget\"] [data-bz-field=\"po-year\"]::before,[data-bz-node=\"om-widget\"] [data-bz-field=\"po-part\"]::before,[data-bz-node=\"om-widget\"] [data-bz-field=\"po2-part\"]::before,[data-bz-node=\"om-widget\"] [data-bz-field=\"po3-part\"]::before{font-size:1.125rem}\n}\n",
+  "js": ""
+}

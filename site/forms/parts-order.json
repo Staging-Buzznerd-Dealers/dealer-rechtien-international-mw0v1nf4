@@ -1,0 +1,292 @@
+{
+  "id": "parts-order",
+  "name": "Order parts",
+  "status": "live",
+  "system": false,
+  "pdpContext": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "parts-enquiry",
+  "submitLabel": "Submit",
+  "successMessage": "Thank you — your parts order request has been received. One of our parts specialists will contact you using your preferred contact method.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "I agree to be contacted about this parts order by phone, text or email."
+  },
+  "fields": [
+    {
+      "id": "po-first",
+      "type": "first_name",
+      "label": "First name",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "po-last",
+      "type": "last_name",
+      "label": "Last name",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "po-email",
+      "type": "email",
+      "label": "Email",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "po-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false,
+      "width": "half"
+    },
+    {
+      "id": "po-contact",
+      "type": "radio",
+      "label": "Contact preference?",
+      "required": false,
+      "options": [
+        {
+          "value": "phone",
+          "label": "Phone"
+        },
+        {
+          "value": "email",
+          "label": "Email"
+        }
+      ]
+    },
+    {
+      "id": "po-year",
+      "type": "number",
+      "label": "Year",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "po-make",
+      "type": "single_line",
+      "label": "Make",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "po-model",
+      "type": "single_line",
+      "label": "Model",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "po-trim",
+      "type": "single_line",
+      "label": "Trim",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "po-trans",
+      "type": "radio",
+      "label": "Transmission",
+      "required": true,
+      "options": [
+        {
+          "value": "automatic",
+          "label": "Automatic"
+        },
+        {
+          "value": "manual",
+          "label": "Manual"
+        }
+      ]
+    },
+    {
+      "id": "po-part",
+      "type": "single_line",
+      "label": "Part name",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "po-partno",
+      "type": "single_line",
+      "label": "Part number",
+      "required": false,
+      "width": "half"
+    },
+    {
+      "id": "po-desc",
+      "type": "paragraph",
+      "label": "Part description",
+      "required": false
+    },
+    {
+      "id": "po-install",
+      "type": "checkboxes",
+      "label": "Installation?",
+      "required": false,
+      "options": [
+        {
+          "value": "yes",
+          "label": "I would like installation with this part"
+        }
+      ]
+    },
+    {
+      "id": "po-more",
+      "type": "dropdown",
+      "label": "How many parts do you need?",
+      "required": false,
+      "options": [
+        {
+          "value": "1",
+          "label": "1 part"
+        },
+        {
+          "value": "2",
+          "label": "2 parts"
+        },
+        {
+          "value": "3",
+          "label": "3 parts"
+        }
+      ]
+    },
+    {
+      "id": "po2-part",
+      "type": "single_line",
+      "label": "Part name",
+      "required": false,
+      "width": "half",
+      "logic": {
+        "logic": "OR",
+        "action": "show",
+        "rules": [
+          {
+            "fieldId": "po-more",
+            "operator": "is",
+            "value": "2"
+          },
+          {
+            "fieldId": "po-more",
+            "operator": "is",
+            "value": "3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "po2-partno",
+      "type": "single_line",
+      "label": "Part number",
+      "required": false,
+      "width": "half",
+      "logic": {
+        "logic": "OR",
+        "action": "show",
+        "rules": [
+          {
+            "fieldId": "po-more",
+            "operator": "is",
+            "value": "2"
+          },
+          {
+            "fieldId": "po-more",
+            "operator": "is",
+            "value": "3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "po2-desc",
+      "type": "paragraph",
+      "label": "Part description",
+      "required": false,
+      "logic": {
+        "logic": "OR",
+        "action": "show",
+        "rules": [
+          {
+            "fieldId": "po-more",
+            "operator": "is",
+            "value": "2"
+          },
+          {
+            "fieldId": "po-more",
+            "operator": "is",
+            "value": "3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "po3-part",
+      "type": "single_line",
+      "label": "Part name",
+      "required": false,
+      "width": "half",
+      "logic": {
+        "logic": "AND",
+        "action": "show",
+        "rules": [
+          {
+            "fieldId": "po-more",
+            "operator": "is",
+            "value": "3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "po3-partno",
+      "type": "single_line",
+      "label": "Part number",
+      "required": false,
+      "width": "half",
+      "logic": {
+        "logic": "AND",
+        "action": "show",
+        "rules": [
+          {
+            "fieldId": "po-more",
+            "operator": "is",
+            "value": "3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "po3-desc",
+      "type": "paragraph",
+      "label": "Part description",
+      "required": false,
+      "logic": {
+        "logic": "AND",
+        "action": "show",
+        "rules": [
+          {
+            "fieldId": "po-more",
+            "operator": "is",
+            "value": "3"
+          }
+        ]
+      }
+    }
+  ],
+  "notifications": [
+    {
+      "id": "po-default",
+      "name": "Default",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "parts-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}
