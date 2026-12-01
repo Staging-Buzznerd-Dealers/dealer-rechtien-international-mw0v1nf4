@@ -302,8 +302,8 @@
   },
   {
     "slug": "team",
-    "title": "Meet the Team",
-    "description": "Meet Rechtien International Trucks and Carolina International Trucks team: executive staff and the people at every location in South Florida and South Carolina.",
+    "title": "Meet the Team | Rechtien & Carolina International Trucks",
+    "description": "Meet the team at Rechtien and Carolina International Trucks. Find your local truck account manager and service experts in Florida and South Carolina.",
     "path": "/team",
     "out": "team/index.html",
     "dir": "team",
@@ -311,7 +311,13 @@
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "truck sales team",
+        "account managers",
+        "Florida",
+        "South Carolina"
+      ]
     },
     "templates": {
       "header": null,
