@@ -818,7 +818,12 @@
     "status": "archived",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "school buses",
+        "electric school bus",
+        "CE Series"
+      ]
     },
     "templates": {
       "header": null,
