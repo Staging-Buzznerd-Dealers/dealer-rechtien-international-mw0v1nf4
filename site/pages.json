@@ -207,15 +207,20 @@
   },
   {
     "slug": "truck-alignments",
-    "title": "Truck Alignments | Rechtien International Trucks and Carolina International Trucks - South Carolina",
-    "description": "Computerized truck and trailer alignments at every Rechtien International Trucks and Carolina International Trucks location, with before and after print-outs from factory-trained technicians.",
+    "title": "Truck Alignment Service in SC | Carolina International",
+    "description": "Professional truck alignment service in South Carolina. Cut tire wear and fuel costs with semi truck wheel alignment at Carolina International Trucks. Book now!",
     "path": "/truck-alignments",
     "out": "truck-alignments/index.html",
     "dir": "truck-alignments",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "semi truck alignment",
+        "wheel alignment",
+        "South Carolina"
+      ]
     },
     "templates": {
       "header": null,
