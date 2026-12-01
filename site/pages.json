@@ -631,15 +631,20 @@
   },
   {
     "slug": "emv-series",
-    "title": "International eMV Electric Truck Series",
-    "description": "The International eMV Series electric truck: 210 kWh battery, 135-mile range and a complete eMobility solution from Rechtien International Trucks and Carolina International Trucks.",
+    "title": "International eMV Electric Truck Series | Rechtien",
+    "description": "Explore the International eMV electric truck series. See range, specs and charging options, and talk to our EV team in Florida and South Carolina.",
     "path": "/emv-series",
     "out": "emv-series/index.html",
     "dir": "emv-series",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "electric truck",
+        "electric medium-duty truck",
+        "EV truck"
+      ]
     },
     "templates": {
       "header": null,
