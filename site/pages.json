@@ -261,7 +261,13 @@
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "connected truck",
+        "fleet management",
+        "International 360",
+        "telematics"
+      ]
     },
     "templates": {
       "header": null,
