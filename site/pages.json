@@ -114,15 +114,21 @@
   },
   {
     "slug": "about",
-    "title": "About Rechtien International Trucks and Carolina International Trucks",
-    "description": "Rechtien International Trucks and Carolina International Trucks: one commercial truck dealer network with 11 locations in South Florida and South Carolina.",
+    "title": "About Rechtien International Trucks & Carolina International",
+    "description": "About Rechtien International Trucks and Carolina International Trucks: one team serving truck buyers and fleets across Florida and South Carolina.",
     "path": "/about",
     "out": "about/index.html",
     "dir": "about",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "Carolina International Trucks",
+        "truck dealer",
+        "Florida",
+        "South Carolina"
+      ]
     },
     "templates": {
       "header": null,
