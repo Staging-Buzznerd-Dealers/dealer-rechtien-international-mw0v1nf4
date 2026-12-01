@@ -654,15 +654,20 @@
   },
   {
     "slug": "zero-emissions",
-    "title": "Zero-Emission Trucks & EV Roadmap",
-    "description": "Zero-emission International trucks and an EV roadmap from Rechtien International Trucks and Carolina International Trucks: consulting, charging and deployment for your fleet.",
+    "title": "Zero-Emission Trucks & EV Roadmap | Rechtien International",
+    "description": "Plan your move to zero-emission trucks. See International electric truck options, charging and incentives with our team in Florida and South Carolina.",
     "path": "/zero-emissions",
     "out": "zero-emissions/index.html",
     "dir": "zero-emissions",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "electric trucks",
+        "EV roadmap",
+        "International electric trucks"
+      ]
     },
     "templates": {
       "header": null,
