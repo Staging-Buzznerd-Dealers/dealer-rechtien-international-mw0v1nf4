@@ -66,15 +66,21 @@
   },
   {
     "slug": "parts",
-    "title": "International Truck Parts: OEM & Aftermarket",
-    "description": "Shop genuine OEM and aftermarket semi truck parts and accessories for heavy duty trucks. Order online; parts delivery in South Carolina and South Florida.",
+    "title": "International Truck Parts: OEM & Aftermarket | Rechtien",
+    "description": "Shop International truck parts, OEM and aftermarket, including Fleetrite. Order online or from our parts counters in Florida and South Carolina.",
     "path": "/parts",
     "out": "parts/index.html",
     "dir": "parts",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "OEM truck parts",
+        "aftermarket truck parts",
+        "Fleetrite",
+        "semi truck parts"
+      ]
     },
     "templates": {
       "header": null,
