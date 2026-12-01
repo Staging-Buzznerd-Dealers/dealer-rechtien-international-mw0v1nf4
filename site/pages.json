@@ -90,15 +90,21 @@
   },
   {
     "slug": "service",
-    "title": "Commercial Truck Service & Repair in Florida & South Carolina",
-    "description": "Truck service and repair for all makes at Rechtien International Trucks and Carolina International Trucks in South Carolina and South Florida: preventive maintenance, diagnostics, warranty work, alignment, A/C and mobile service.",
+    "title": "Commercial Truck Service & Repair in FL & SC | Rechtien",
+    "description": "Commercial truck service and repair for International and all makes. Certified technicians at locations across Florida and South Carolina. Book now!",
     "path": "/service",
     "out": "service/index.html",
     "dir": "service",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "truck repair",
+        "semi truck service",
+        "Florida",
+        "South Carolina"
+      ]
     },
     "templates": {
       "header": null,
