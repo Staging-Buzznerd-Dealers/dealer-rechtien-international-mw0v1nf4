@@ -23,15 +23,20 @@
   },
   {
     "slug": "specifications",
-    "title": "S13 Integrated Powertrain & Brochures",
-    "description": "International specification sheets by series, S13 integrated powertrain documentation and competitive comparisons — every one a free PDF download.",
+    "title": "S13 Integrated Powertrain & Truck Brochures | Rechtien",
+    "description": "Explore the International S13 integrated powertrain. Download truck brochures and spec sheets, and talk to our team in Florida and South Carolina.",
     "path": "/specifications",
     "out": "specifications/index.html",
     "dir": "specifications",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "International S13",
+        "truck brochures",
+        "spec sheets"
+      ]
     },
     "templates": {
       "header": null,
