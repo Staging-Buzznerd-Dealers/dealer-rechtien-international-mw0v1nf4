@@ -888,7 +888,11 @@
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "truck dealer contact",
+        "Carolina International Trucks"
+      ]
     },
     "templates": {
       "header": null,
