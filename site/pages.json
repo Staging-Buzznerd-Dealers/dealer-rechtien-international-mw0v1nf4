@@ -138,15 +138,20 @@
   },
   {
     "slug": "financing",
-    "title": "Commercial Semi-Truck Financing & Leasing",
-    "description": "Commercial semi-truck financing and leasing through International Financial at Rechtien International Trucks and Carolina International Trucks in South Florida and South Carolina.",
+    "title": "Commercial Truck Financing & Leasing | Rechtien",
+    "description": "Commercial truck financing and leasing for new and used trucks. Apply online and get flexible options from our team in Florida and South Carolina.",
     "path": "/financing",
     "out": "financing/index.html",
     "dir": "financing",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "semi truck financing",
+        "truck leasing",
+        "International Financial"
+      ]
     },
     "templates": {
       "header": null,
