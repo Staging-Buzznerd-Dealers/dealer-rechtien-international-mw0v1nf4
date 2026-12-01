@@ -856,7 +856,7 @@
   },
   {
     "slug": "careers",
-    "title": "Careers: Rechtien International Trucks & Rechtien International Trucks and Carolina International Trucks - South Carolina",
+    "title": "Careers: Rechtien International Trucks & Carolina International Trucks",
     "description": "Build a career with Rechtien International Trucks in South Florida or Rechtien International Trucks and Carolina International Trucks - South Carolina: open positions, benefits, employee stories and our talent community.",
     "path": "/careers",
     "out": "careers/index.html",
@@ -864,7 +864,13 @@
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "diesel technician jobs",
+        "truck sales jobs",
+        "Florida",
+        "South Carolina"
+      ]
     },
     "templates": {
       "header": null,
