@@ -230,15 +230,20 @@
   },
   {
     "slug": "mobile-service",
-    "title": "Mobile Truck Service | Idealease Mobile Service",
-    "description": "Idealease Mobile Service brings truck maintenance to your location, at Rechtien International Trucks and Carolina International Trucks in South Florida and South Carolina.",
+    "title": "Mobile Truck Service & Repair | Idealease Mobile Service",
+    "description": "Mobile truck service that comes to your fleet. Idealease mobile technicians handle on-site maintenance and repairs to keep trucks on the road.",
     "path": "/mobile-service",
     "out": "mobile-service/index.html",
     "dir": "mobile-service",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "mobile truck repair",
+        "Idealease mobile service",
+        "on-site truck service"
+      ]
     },
     "templates": {
       "header": null,
