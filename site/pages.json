@@ -749,7 +749,12 @@
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "express truck service",
+        "quick truck repair",
+        "South Carolina"
+      ]
     },
     "templates": {
       "header": null,
