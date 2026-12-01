@@ -841,7 +841,12 @@
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "Florida truck dealer",
+        "South Carolina truck dealer",
+        "hours"
+      ]
     },
     "templates": {
       "header": null,
