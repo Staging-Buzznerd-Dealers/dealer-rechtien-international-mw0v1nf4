@@ -677,15 +677,20 @@
   },
   {
     "slug": "service-specials",
-    "title": "Truck Service Specials & Coupons",
-    "description": "Truck service specials from Rechtien International Trucks and Carolina International Trucks in South Florida: DPF cleaning, oil and filter, quick lube and B service pricing.",
+    "title": "Truck Service Specials & Coupons | Rechtien International",
+    "description": "Save with current truck service specials and coupons on maintenance, repairs and parts at our Florida and South Carolina service locations.",
     "path": "/service-specials",
     "out": "service-specials/index.html",
     "dir": "service-specials",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "truck service coupons",
+        "truck repair deals",
+        "parts specials"
+      ]
     },
     "templates": {
       "header": null,
