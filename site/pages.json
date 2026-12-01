@@ -184,15 +184,20 @@
   },
   {
     "slug": "truck-configurator",
-    "title": "Semi Truck Configurator | Rechtien International Trucks and Carolina International Trucks",
-    "description": "Build your International semi truck by series, cab, powertrain and equipment, then send Rechtien International Trucks and Carolina International Trucks the spec for pricing, lead time and upfit.",
+    "title": "Semi Truck Configurator | International Truck Configurator",
+    "description": "Use the International truck configurator to build your truck by model, engine and options, then request a quote from our Florida or South Carolina team.",
     "path": "/truck-configurator",
     "out": "truck-configurator/index.html",
     "dir": "truck-configurator",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "build your truck",
+        "International trucks",
+        "spec a truck"
+      ]
     },
     "templates": {
       "header": null,
