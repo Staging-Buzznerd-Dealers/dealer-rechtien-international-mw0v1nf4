@@ -161,15 +161,20 @@
   },
   {
     "slug": "lease-rental",
-    "title": "Semi Truck Leasing & Rentals | Idealease",
-    "description": "Semi truck leasing and rentals with Idealease at Rechtien International Trucks and Carolina International Trucks in South Florida and South Carolina.",
+    "title": "Semi Truck Leasing & Rentals | Idealease | Rechtien",
+    "description": "Semi truck leasing and short-term truck rentals through Idealease. Full-service leasing options for fleets in Florida and South Carolina. Check it out!",
     "path": "/lease-rental",
     "out": "lease-rental/index.html",
     "dir": "lease-rental",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "truck rental",
+        "Idealease",
+        "full-service leasing"
+      ]
     },
     "templates": {
       "header": null,
