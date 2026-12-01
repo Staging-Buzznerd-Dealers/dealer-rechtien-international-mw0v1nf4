@@ -708,7 +708,12 @@
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "Rechtien University",
+        "diesel technician training",
+        "careers"
+      ]
     },
     "templates": {
       "header": null,
