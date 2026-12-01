@@ -277,8 +277,8 @@
   },
   {
     "slug": "team-david-milliken",
-    "title": "David Milliken — General Manager, Greer & Greenville, SC",
-    "description": "Meet David Milliken, General Manager at Rechtien International Trucks and Carolina International Trucks in Greer and Greenville, SC. Contact David, and see his inventory.",
+    "title": "Meet the Team | Rechtien & Carolina International Trucks",
+    "description": "Meet the team at Rechtien and Carolina International Trucks. Find your local truck account manager and service experts in Florida and South Carolina.",
     "path": "/team/david-milliken",
     "out": "team/david-milliken/index.html",
     "dir": "team-david-milliken",
@@ -286,7 +286,13 @@
     "status": "draft",
     "seo": {
       "ogImage": null,
-      "noindex": true
+      "noindex": true,
+      "keywords": [
+        "truck sales team",
+        "account managers",
+        "Florida",
+        "South Carolina"
+      ]
     },
     "templates": {
       "header": null,
