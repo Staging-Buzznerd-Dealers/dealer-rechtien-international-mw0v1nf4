@@ -928,7 +928,12 @@
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": [
+        "collision repair",
+        "truck paint",
+        "Columbia SC"
+      ]
     },
     "templates": {
       "header": null,
