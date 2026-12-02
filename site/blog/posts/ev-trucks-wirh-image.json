@@ -64,8 +64,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://example.com/image.jpg",
-                      "alt": "Electric Truck"
+                      "src": "https://vendure.ai4dealerships.com/assets/source/84/dms-0f6000b5cd24.jpg",
+                      "alt": "Electric Truck",
+                      "width": 2000,
+                      "height": 1503
                     },
                     "caption": "Electric Truck Model",
                     "width": "full"
