@@ -1,0 +1,81 @@
+{
+  "slug": "ev-trucks-wirh-image",
+  "title": "Ev Trucks Wirh Image",
+  "description": "",
+  "status": "draft",
+  "date": "2026-12-02",
+  "coverImage": null,
+  "nodes": [
+    {
+      "id": "ev-trucks-section",
+      "type": "section",
+      "props": {
+        "width": "wide",
+        "background": "none",
+        "paddingY": 7
+      },
+      "children": [
+        {
+          "id": "ev-trucks-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "align": "center",
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "ev-trucks-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "ev-trucks-heading",
+                  "type": "heading",
+                  "props": {
+                    "text": "EV Trucks",
+                    "headingLevel": 1,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "ev-trucks-text",
+                  "type": "text",
+                  "props": {
+                    "text": "Explore the latest in Electric Vehicle Trucks technology and innovation. Learn more about the features and benefits of transitioning to electric trucks for your business.",
+                    "align": "center"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ev-trucks-image",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "ev-trucks-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "https://example.com/image.jpg",
+                      "alt": "Electric Truck"
+                    },
+                    "caption": "Electric Truck Model",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
