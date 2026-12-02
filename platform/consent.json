@@ -1,0 +1,10 @@
+{
+  "mode": "opt-out",
+  "version": 1,
+  "gcmEnabled": true,
+  "layout": "banner",
+  "position": "bottom",
+  "primaryColor": "#ff6714",
+  "buttonTextColor": "#ffffff",
+  "fontSize": 16
+}
