@@ -116,7 +116,7 @@
       "category": "essential",
       "pattern": "youtube.com|youtube-nocookie.com|youtu.be|ytimg.com",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_vimeo",
@@ -137,6 +137,17 @@
       "description": "Google Maps. Embedded maps load only once this category is allowed.",
       "category": "functional",
       "pattern": "google.com/maps|maps.google.|maps.googleapis.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_52cv267e",
+      "name": "SEARCH_SAMESITE",
+      "domain": ".google.com",
+      "duration": "session",
+      "description": "",
+      "category": "essential",
+      "pattern": "",
       "httpOnly": false,
       "enabled": true
     }
