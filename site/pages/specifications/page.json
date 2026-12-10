@@ -320,9 +320,10 @@
                       "poster": "https://vendure.ai4dealerships.com/assets/source/c2/s13-1.jpg",
                       "title": "International S13 Integrated Powertrain video"
                     },
-                    "controls": true,
+                    "controls": false,
                     "width": "full",
-                    "autoplay": true
+                    "autoplay": true,
+                    "loop": true
                   }
                 }
               ]
