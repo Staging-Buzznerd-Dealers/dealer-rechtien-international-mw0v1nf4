@@ -113,10 +113,10 @@
       "domain": ".youtube.com",
       "duration": "Session",
       "description": "YouTube video player. Embedded videos (including the privacy-enhanced youtube-nocookie.com player) load only once this category is allowed.",
-      "category": "functional",
+      "category": "essential",
       "pattern": "youtube.com|youtube-nocookie.com|youtu.be|ytimg.com",
       "httpOnly": false,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "ck_vimeo",
