@@ -1,10 +1,144 @@
 {
   "mode": "opt-out",
-  "version": 1,
+  "version": 2,
   "gcmEnabled": true,
   "layout": "banner",
   "position": "bottom",
   "primaryColor": "#ff6714",
   "buttonTextColor": "#ffffff",
-  "fontSize": 16
+  "fontSize": 16,
+  "cookies": [
+    {
+      "id": "ck_bz_consent",
+      "name": "bz_consent",
+      "domain": "",
+      "duration": "1 year",
+      "description": "Stores the visitor's cookie consent choices for this site.",
+      "category": "essential",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_bn_visitor",
+      "name": "bn_visitor",
+      "domain": "",
+      "duration": "1 year",
+      "description": "Identifies a returning visitor on the inventory pages so this site can count unique visits.",
+      "category": "analytics",
+      "pattern": "",
+      "httpOnly": true,
+      "enabled": true
+    },
+    {
+      "id": "ck_bn_session",
+      "name": "bn_session",
+      "domain": "",
+      "duration": "30 minutes",
+      "description": "Groups the inventory pages a visitor views in one visit.",
+      "category": "analytics",
+      "pattern": "",
+      "httpOnly": true,
+      "enabled": true
+    },
+    {
+      "id": "ck_ga",
+      "name": "_ga",
+      "domain": "",
+      "duration": "2 years",
+      "description": "Google Analytics cookie used to distinguish unique users.",
+      "category": "analytics",
+      "pattern": "google-analytics.com|googletagmanager.com|analytics.google.com|stats.g.doubleclick.net",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_ga_property",
+      "name": "_ga_*",
+      "domain": "",
+      "duration": "2 years",
+      "description": "Google Analytics 4 cookie that keeps the session state of one property.",
+      "category": "analytics",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_gid",
+      "name": "_gid",
+      "domain": "",
+      "duration": "1 day",
+      "description": "Google Analytics cookie used to distinguish users.",
+      "category": "analytics",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_fbp",
+      "name": "_fbp",
+      "domain": "",
+      "duration": "3 months",
+      "description": "Meta (Facebook) Pixel cookie used to deliver and measure advertising.",
+      "category": "marketing",
+      "pattern": "connect.facebook.net|facebook.com/tr",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_fbc",
+      "name": "_fbc",
+      "domain": "",
+      "duration": "3 months",
+      "description": "Meta (Facebook) cookie that stores the last ad click.",
+      "category": "marketing",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_gcl_au",
+      "name": "_gcl_au",
+      "domain": "",
+      "duration": "3 months",
+      "description": "Google Ads / DoubleClick conversion cookie.",
+      "category": "marketing",
+      "pattern": "googleadservices.com|googlesyndication.com|doubleclick.net|google.com/ads|googletagmanager.com/gtag/js?id=AW-|googletagmanager.com/gtag/js?id=DC-",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_youtube",
+      "name": "YSC",
+      "domain": ".youtube.com",
+      "duration": "Session",
+      "description": "YouTube video player. Embedded videos (including the privacy-enhanced youtube-nocookie.com player) load only once this category is allowed.",
+      "category": "functional",
+      "pattern": "youtube.com|youtube-nocookie.com|youtu.be|ytimg.com",
+      "httpOnly": false,
+      "enabled": false
+    },
+    {
+      "id": "ck_vimeo",
+      "name": "vuid",
+      "domain": ".vimeo.com",
+      "duration": "2 years",
+      "description": "Vimeo video player. Embedded Vimeo videos load only once this category is allowed.",
+      "category": "functional",
+      "pattern": "player.vimeo.com|vimeo.com/video",
+      "httpOnly": false,
+      "enabled": false
+    },
+    {
+      "id": "ck_google_maps",
+      "name": "NID",
+      "domain": ".google.com",
+      "duration": "6 months",
+      "description": "Google Maps. Embedded maps load only once this category is allowed.",
+      "category": "functional",
+      "pattern": "google.com/maps|maps.google.|maps.googleapis.com",
+      "httpOnly": false,
+      "enabled": true
+    }
+  ]
 }
