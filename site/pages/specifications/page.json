@@ -434,8 +434,9 @@
                 }
               ],
               "inventoryUrl": "/store/inventory",
-              "videoSrc": "/videos/specifications-banner-placeholder.mp4",
-              "videoPoster": "/images/specifications-banner-poster.jpg"
+              "videoPoster": "/images/specifications-banner-poster.jpg",
+              "image": {},
+              "videoSrc": "https://www.youtube.com/watch?v=PtBG7HDH8iA"
             },
             {
               "title": "International eMV Series",
