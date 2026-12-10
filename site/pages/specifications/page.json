@@ -321,7 +321,8 @@
                       "title": "International S13 Integrated Powertrain video"
                     },
                     "controls": true,
-                    "width": "full"
+                    "width": "full",
+                    "autoplay": true
                   }
                 }
               ]
